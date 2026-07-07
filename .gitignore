@@ -6,3 +6,11 @@ __pycache__/
 .venv/
 venv/
 terminals/
+
+# Generated output CSVs
+*_output.csv
+*_output*.csv
+cable_runs_by_color*.csv
+
+# Local scratch/output folders
+old/
